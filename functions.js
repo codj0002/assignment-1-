@@ -14,7 +14,7 @@ function order(clients, property) {
     if (a[property] > b[property]) return 1;
     if (a[property] < b[property]) return -1;
     return 0;
-  });
+  }); 
 }
 
 // 3. total — returns the sum of all balances
